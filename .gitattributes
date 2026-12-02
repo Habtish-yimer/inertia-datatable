@@ -2,12 +2,7 @@
 
 # Left out of the Composer package (dist): it ships src/, config/, lang/ and stubs/
 /.github            export-ignore
-/docs               export-ignore
-/r                  export-ignore
-/registry           export-ignore
 /registry.json      export-ignore
-/skill              export-ignore
-/tests              export-ignore
 /.editorconfig      export-ignore
 /.gitattributes     export-ignore
 /.gitignore         export-ignore
